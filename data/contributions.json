@@ -1844,13 +1844,13 @@
     },
     {
       "date": "2026-12-10",
-      "count": 57,
-      "level": 2
+      "count": 60,
+      "level": 3
     },
     {
       "date": "2026-12-11",
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 1
     }
   ]
 }
