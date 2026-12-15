@@ -3,3 +3,6 @@ __pycache__/
 .venv/
 source-photo.*
 source-prepped.png
+
+# Local-only: analyzes private repos with your gh login
+scripts/private_languages_local.py

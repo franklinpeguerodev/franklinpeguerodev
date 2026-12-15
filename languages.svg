@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="415" height="298" viewBox="0 0 415 298">
+<rect width="415" height="298" rx="12" fill="#0a1020" stroke="#22d3ee" stroke-opacity=".45"/>
+<style>text{font-family:monospace}.t{fill:#22d3ee;font-size:16px;font-weight:bold}.n{fill:#e6f6ff;font-size:13px}.p{fill:#7f93b2;font-size:13px}.b{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow .8s ease forwards}@keyframes grow{to{transform:scaleX(1)}}</style>
+<text class="t" x="28" y="36">&lt;/&gt; Most Used Languages</text>
+<text class="n" x="28" y="76">C#</text><text class="p" x="387" y="76" text-anchor="end">42.9%</text><rect x="28" y="84" width="359" height="7" rx="3.5" fill="#1b2a45"/><rect class="b" style="animation-delay:0.00s" x="28" y="84" width="154.0" height="7" rx="3.5" fill="#22d3ee"/>
+<text class="n" x="28" y="120">Dart</text><text class="p" x="387" y="120" text-anchor="end">30.4%</text><rect x="28" y="128" width="359" height="7" rx="3.5" fill="#1b2a45"/><rect class="b" style="animation-delay:0.12s" x="28" y="128" width="109.0" height="7" rx="3.5" fill="#2f6bff"/>
+<text class="n" x="28" y="164">TypeScript</text><text class="p" x="387" y="164" text-anchor="end">12.7%</text><rect x="28" y="172" width="359" height="7" rx="3.5" fill="#1b2a45"/><rect class="b" style="animation-delay:0.24s" x="28" y="172" width="45.7" height="7" rx="3.5" fill="#2dd4bf"/>
+<text class="n" x="28" y="208">Java</text><text class="p" x="387" y="208" text-anchor="end">5.4%</text><rect x="28" y="216" width="359" height="7" rx="3.5" fill="#1b2a45"/><rect class="b" style="animation-delay:0.36s" x="28" y="216" width="19.5" height="7" rx="3.5" fill="#60a5fa"/>
+<text class="n" x="28" y="252">JavaScript</text><text class="p" x="387" y="252" text-anchor="end">3.7%</text><rect x="28" y="260" width="359" height="7" rx="3.5" fill="#1b2a45"/><rect class="b" style="animation-delay:0.48s" x="28" y="260" width="13.2" height="7" rx="3.5" fill="#8af7ff"/>
+</svg>
