@@ -10,6 +10,6 @@
 .clip{animation:typing 8s steps(46, end) infinite}@keyframes typing{0%{width:0}45%,90%{width:391.0px}100%{width:0}}
 .cur{animation:move 8s steps(46, end) infinite,blink 1s steps(1) infinite}@keyframes move{0%{transform:translateX(0)}45%,90%{transform:translateX(391.0px)}100%{transform:translateX(0)}}@keyframes blink{50%{opacity:0}}</style>
 <text class="name" x="430.0" y="68" text-anchor="middle">Franklin Peguero</text>
-<text class="tag" x="234.5" y="108" clip-path="url(#type)">Developer · C# · Java · Building useful things</text>
+<text class="tag" x="234.5" y="108" textLength="391.0" lengthAdjust="spacingAndGlyphs" clip-path="url(#type)">Developer · C# · Java · Building useful things</text>
 <rect class="cur" x="237.5" y="95" width="8" height="16" fill="#22d3ee"/>
 </svg>

@@ -17,9 +17,9 @@ def main() -> None:
     start = date.fromordinal(first.toordinal() - (first.weekday() + 1) % 7)
     last = date.fromisoformat(days[-1]["date"])
     by_date = {item["date"]: item for item in days}
-    cell, gap, left, top = 11, 4, 36, 48
+    cell, gap, left, top = 11, 4, 41, 48
     columns = min(53, (last - start).days // 7 + 1)
-    width, height = left + columns * (cell + gap) + 18, 190
+    width, height = 860, 190  # same width as header.svg so the edges line up
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}"><rect width="100%" height="100%" rx="12" fill="#0a1020" stroke="#22d3ee" stroke-opacity=".45"/>', '<style>text{font-family:monospace;fill:#7f93b2;font-size:11px}.day{filter:drop-shadow(0 0 2px rgba(34,211,238,.25))}.day{opacity:0;animation:reveal .3s ease forwards}@keyframes reveal{to{opacity:1}}</style>', f'<text x="{left}" y="23" fill="#e6f6ff">{data["username"]} · contributions in the last year</text>']
     seen_months = set()
     for week in range(columns):
@@ -29,7 +29,7 @@ def main() -> None:
             seen_months.add(month_key)
             parts.append(f'<text x="{left + week * (cell + gap)}" y="40">{week_start.strftime("%b")}</text>')
     for weekday, label in ((0, "Sun"), (2, "Tue"), (4, "Thu")):
-        parts.append(f'<text x="7" y="{top + weekday * (cell + gap) + 9}">{label}</text>')
+        parts.append(f'<text x="{left - 29}" y="{top + weekday * (cell + gap) + 9}">{label}</text>')
     for week in range(columns):
         for row in range(7):
             current = date.fromordinal(start.toordinal() + week * 7 + row)

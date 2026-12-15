@@ -9,6 +9,10 @@ def fmt(d: date) -> str:
     return f"{d.strftime('%b')} {d.day}"
 
 
+def fmt_month(d: date) -> str:
+    return f"{d.strftime('%b')} {d.year}"
+
+
 def main() -> None:
     data = json.loads(Path("data/contributions.json").read_text(encoding="utf-8"))
     days = sorted(data["days"], key=lambda item: item["date"])
@@ -58,7 +62,7 @@ def main() -> None:
 @keyframes draw{{to{{stroke-dashoffset:0}}}}</style>
 <text class="title" x="28" y="36">&lt;/&gt; Contribution Streak</text>
 <line x1="138" y1="68" x2="138" y2="204" stroke="#1e3a5f"/><line x1="277" y1="68" x2="277" y2="204" stroke="#1e3a5f"/>
-<text class="big" x="69" y="116">{total:,}</text><text class="lab" x="69" y="170">Last 12 months</text><text class="dt" x="69" y="190">{fmt(first)} - {fmt(last)}</text>
+<text class="big" x="69" y="116">{total:,}</text><text class="lab" x="69" y="170">Last 12 months</text><text class="dt" x="69" y="190">{fmt_month(first)} - {fmt_month(last)}</text>
 <circle cx="207" cy="108" r="34" fill="none" stroke="#12203a" stroke-width="5"/>
 <circle class="ring" cx="207" cy="108" r="34" fill="none" stroke="#22d3ee" stroke-width="5" stroke-linecap="round"/>
 <rect x="195" y="62" width="24" height="18" fill="#0a1020"/>
