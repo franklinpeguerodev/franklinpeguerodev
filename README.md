@@ -1,11 +1,13 @@
 <div align="center">
 
-<h3><code>franklinpeguerodev@github ~ $ ./contributions.sh</code></h3>
+<img src="./header.svg" width="860" alt="Franklin Peguero" />
+
+<br>
+
 <img src="./contrib-heatmap-live.svg" width="860" alt="Mapa de contribuciones de GitHub" />
 
-<br><br>
+<br>
 
-<h3><code>franklinpeguerodev@github ~ $ whoami</code></h3>
-<img src="./info-card.svg" width="490" alt="Tarjeta de información de Franklin" />
+<img src="./languages.svg" width="410" alt="Lenguajes más usados" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./streak-card.svg" width="410" alt="Racha de contribuciones" />
 
 </div>

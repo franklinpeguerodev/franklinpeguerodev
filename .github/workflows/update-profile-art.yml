@@ -25,7 +25,11 @@ jobs:
       - run: pip install requests==2.32.3 beautifulsoup4==4.12.3
       - run: python scripts/fetch_contributions.py
       - run: python scripts/render_heatmap_svg.py
+      - run: python scripts/render_streak_svg.py
+      - run: python scripts/render_languages_svg.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: refresh contribution graph [skip ci]"
-          file_pattern: "data/contributions.json contrib-heatmap-live.svg"
+          file_pattern: "data/contributions.json contrib-heatmap-live.svg streak-card.svg languages.svg"
